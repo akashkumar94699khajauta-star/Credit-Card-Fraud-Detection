@@ -1,68 +1,113 @@
-# Credit Card Fraud Detection Using Machine Learning
+# 💳 Credit Card Fraud Detection Using Machine Learning
 
-A beginner-friendly supervised-learning project aligned with AI Project 2:
-- Load and understand a dataset
-- Split data into training and testing sets
-- Apply a classification algorithm
-- Train, test, validate, and evaluate the model
+A machine learning project designed to identify fraudulent credit card transactions using supervised learning algorithms.
 
-## Project
-Predict whether a credit-card transaction is:
-- 0 = Genuine
-- 1 = Fraudulent
+## 🚀 Project Overview
 
-## Dataset
-This project uses a synthetic transaction dataset generated locally by `generate_dataset.py`.
-This avoids requiring an external download and makes the project reproducible.
+This project predicts whether a transaction is genuine or fraudulent using transaction patterns and financial features.
 
-## Features
-- amount
-- transaction_hour
-- distance_from_home_km
-- distance_from_last_transaction_km
-- online_transaction
-- international_transaction
-- merchant_risk_score
-- card_present
-- transaction_velocity
-- account_age_days
+## ✨ Key Features
 
-Target:
-- fraud
+- Fraud transaction prediction
+- Synthetic dataset generation
+- Data preprocessing
+- Model training and evaluation
+- Confusion matrix visualization
+- Feature importance analysis
 
-## Algorithms
-The main model is Random Forest, a strong classification algorithm for tabular data.
-The project also includes Logistic Regression as a simple baseline.
+## 🛠️ Technology Stack
 
-## Run
+- Python
+- Machine Learning
+- Scikit-learn
+- Pandas
+- NumPy
 
-### 1. Install dependencies
+## 🤖 Machine Learning Algorithms
+
+- Random Forest
+- Logistic Regression
+
+## 📂 Project Structure
+
+```text
+Credit-Card-Fraud-Detection/
+├── credit_card_transactions.csv
+├── generate_dataset.py
+├── train.py
+├── predict.py
+├── requirements.txt
+├── PROJECT_REPORT.md
+├── README.md
+└── LICENSE
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/akashkumar94699khajauta-star/Credit-Card-Fraud-Detection.git
+cd Credit-Card-Fraud-Detection
+```
+
+Install dependencies:
+
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. Generate the dataset
+Generate dataset:
+
 ```bash
 python generate_dataset.py
 ```
 
-### 3. Train and evaluate
+Train the model:
+
 ```bash
 python train.py
 ```
 
-### 4. Predict a new transaction
+Run prediction:
+
 ```bash
 python predict.py
 ```
 
-The training script creates:
-- models/random_forest.joblib
-- models/scaler.joblib
-- reports/metrics.json
-- reports/confusion_matrix.png
-- reports/feature_importance.png
+## 📊 Model Evaluation
 
-## Important
-This is an educational demonstration, not a real banking/fraud-prevention system.
-Synthetic data is used, so reported accuracy should not be treated as real-world performance.
+- Accuracy
+- Precision
+- Recall
+- F1 Score
+- Confusion Matrix
+
+## 🎯 Project Objective
+
+To understand how machine learning can help identify suspicious financial transactions.
+
+## 🔮 Future Improvements
+
+- Real-time fraud detection
+- Interactive dashboard
+- Deep learning models
+- Real-world dataset integration
+
+## ⚠️ Disclaimer
+
+This project uses synthetic data for educational purposes and is not a production banking system.
+
+## 👨‍💻 Developer
+
+**Akash Kumar**
+
+B.Tech – Artificial Intelligence & Machine Learning
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+## ⭐ Support
+
+If you like this project, please give it a star!
